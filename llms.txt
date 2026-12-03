@@ -13,9 +13,9 @@
 - Auto body shop
 
 ## Guides
+- [Plumbing Company Vallejo Homeowners Can Call](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/plumbing-company-vallejo/): Get a clear next step for plumbing concerns with Plumbing Company Vallejo service in Vallejo. Call Wright Brothers Plumbing & Gas today.
 - [Vallejo Plumber for Your Next Plumbing Concern](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/vallejo-plumber/): Need a Vallejo Plumber? Get a clear next step for a leak, fixture issue, or other plumbing concern in Vallejo. Call Wright Brothers Plumbing & Gas.
 - [Plumbing Contractor Vallejo for Planned Work](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/plumbing-contractor-vallejo/): Planning plumbing work? A Plumbing Contractor Vallejo can help clarify the scope and next steps. Call Wright Brothers Plumbing & Gas in Vallejo today.
-- [Plumbing Company Vallejo Homeowners Can Call](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/plumbing-company-vallejo/): Get a clear next step for plumbing concerns with Plumbing Company Vallejo service in Vallejo. Call Wright Brothers Plumbing & Gas today.
 - [Plumbing Repair Vallejo for Problems at Home](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/plumbing-repair-vallejo/): Sort out a plumbing issue with Plumbing Repair Vallejo service in Vallejo. Call Wright Brothers Plumbing & Gas to explain what needs attention.
 - [Gas Line Repair Vallejo for Homeowners](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/gas-line-repair-vallejo/): Gas Line Repair Vallejo guidance for safer next steps at home. Call Wright Brothers Plumbing & Gas in Vallejo to talk through the issue today.
 - [Gas Line Installation Vallejo for Home Projects](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/gas-line-installation-vallejo/): Gas Line Installation Vallejo planning for an appliance connection at home. Call Wright Brothers Plumbing & Gas in Vallejo to discuss your project.
@@ -36,4 +36,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/news/rss.xml)
-- [Main resource site](https://wright-brothers-plumbing-vallejo.localbusinesses1.chatgpt.site)
+- [Main resource site](https://wright-brothers-plumbing-vallejo.localbusinesses1.chatgpt.site/resources/)
