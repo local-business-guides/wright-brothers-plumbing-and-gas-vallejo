@@ -25,6 +25,7 @@
 - [Licensed Plumber Vallejo: What to Check First](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/licensed-plumber-vallejo/): Licensed Plumber Vallejo guidance to help you check credentials before work starts. Contact Wright Brothers Plumbing & Gas in Vallejo and call today.
 
 ## Newsroom
+- [Vallejo Plumbing Company Guide Now Has Video, Podcast and SoundCloud Versions](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/news/2026-12-03-vallejo-plumbing-company-guide-now-has-video/): Wright Brothers Plumbing & Gas has published a Vallejo plumbing company guide with companion video, podcast and audio versions. (2026-12-03)
 - [Wright Brothers Plumbing & Gas Shares Plumber Vallejo Information](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/news/2026-11-10-wright-brothers-plumbing-gas-shares-plumber/): Wright Brothers Plumbing & Gas published new Plumber Vallejo information this week as a YouTube video, podcast episode and SoundCloud audio. (2026-11-10)
 - [Wright Brothers Plumbing & Gas Shares Vallejo Plumber Guide in Several Formats](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/news/2026-11-10-wright-brothers-plumbing-gas-shares-vallejo/): Wright Brothers Plumbing & Gas has published a Vallejo Plumber guide, with related video, podcast and audio versions available. (2026-11-10)
 
@@ -36,4 +37,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/wright-brothers-plumbing-and-gas-vallejo/news/rss.xml)
-- [Main resource site](https://wright-brothers-plumbing-vallejo.localbusinesses1.chatgpt.site/resources/)
+- [Main resource site](https://wright-brothers-plumbing-vallejo.localbusinesses1.chatgpt.site/plumbing-company-vallejo/)
